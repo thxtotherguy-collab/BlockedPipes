@@ -365,57 +365,57 @@ const Home = () => {
               <CardContent className="p-8">
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div>
-                    <label className="block text-sm font-semibold mb-2 text-white">Name *</label>
+                    <label className="block text-sm font-semibold mb-2 text-gray-900">Name *</label>
                     <Input
                       type="text"
                       name="name"
                       value={formData.name}
                       onChange={handleChange}
-                      className="bg-white/10 border-white/20 text-white placeholder:text-gray-400"
+                      className="bg-white border-gray-300 text-gray-900 placeholder:text-gray-500"
                       placeholder="Your full name"
                       required />
 
                   </div>
 
                   <div>
-                    <label className="block text-sm font-semibold mb-2 text-white">Phone *</label>
+                    <label className="block text-sm font-semibold mb-2 text-gray-900">Phone *</label>
                     <Input
                       type="tel"
                       name="phone"
                       value={formData.phone}
                       onChange={handleChange}
-                      className="bg-white/10 border-white/20 text-white placeholder:text-gray-400"
+                      className="bg-white border-gray-300 text-gray-900 placeholder:text-gray-500"
                       placeholder="Your phone number"
                       required />
 
                   </div>
 
                   <div>
-                    <label className="block text-sm font-semibold mb-2 text-white">Email</label>
+                    <label className="block text-sm font-semibold mb-2 text-gray-900">Email</label>
                     <Input
                       type="email"
                       name="email"
                       value={formData.email}
                       onChange={handleChange}
-                      className="bg-white/10 border-white/20 text-white placeholder:text-gray-400"
+                      className="bg-white border-gray-300 text-gray-900 placeholder:text-gray-500"
                       placeholder="your.email@example.com" />
 
                   </div>
 
                   <div>
-                    <label className="block text-sm font-semibold mb-2 text-white">Address</label>
+                    <label className="block text-sm font-semibold mb-2 text-gray-900">Address</label>
                     <Input
                       type="text"
                       name="address"
                       value={formData.address}
                       onChange={handleChange}
-                      className="bg-white/10 border-white/20 text-white placeholder:text-gray-400"
+                      className="bg-white border-gray-300 text-gray-900 placeholder:text-gray-500"
                       placeholder="Your service address" />
 
                   </div>
 
                   <div>
-                    <label className="block text-sm font-semibold mb-2 text-white">Service Needed *</label>
+                    <label className="block text-sm font-semibold mb-2 text-gray-900">Service Needed *</label>
                     <select
                       name="service"
                       value={formData.service}
