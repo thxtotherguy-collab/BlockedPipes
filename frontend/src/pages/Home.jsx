@@ -182,12 +182,12 @@ const Home = () => {
             { icon: <Shield className="w-8 h-8" />, title: 'Certified Experts', subtitle: 'Licensed & Insured' },
             { icon: <CheckCircle className="w-8 h-8" />, title: '5000+ Jobs', subtitle: 'Completed Successfully' }].
             map((stat, index) =>
-            <Card key={index} className="bg-white/10 backdrop-blur-md border-white/20 hover:bg-white/20 transition-all duration-300">
+            <Card key={index} className="bg-white border-2 border-gray-200 hover:border-red-600 hover:shadow-xl transition-all duration-300">
                 <CardContent className="p-6 flex items-center space-x-4">
-                  <div className="text-red-500">{stat.icon}</div>
+                  <div className="text-red-600">{stat.icon}</div>
                   <div>
-                    <h3 className="text-white font-bold text-lg">{stat.title}</h3>
-                    <p className="text-gray-300 text-sm">{stat.subtitle}</p>
+                    <h3 className="text-gray-900 font-bold text-lg">{stat.title}</h3>
+                    <p className="text-gray-600 text-sm">{stat.subtitle}</p>
                   </div>
                 </CardContent>
               </Card>
