@@ -128,14 +128,14 @@ const Home = () => {
       </header>
 
       {/* Hero Section */}
-      <section className="relative pt-24 pb-20 overflow-hidden">
+      <section className="relative pt-24 pb-20 overflow-hidden bg-white">
         <div className="absolute inset-0 z-0">
           <img
-            src="https://images.unsplash.com/photo-1635221798248-8a3452ad07cd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBwbHVtYmVyfGVufDB8fHx8MTc3MDc5NDk0NXww&ixlib=rb-4.1.0&q=85"
-            alt="Professional Plumbing"
+            src="https://images.pexels.com/photos/7859953/pexels-photo-7859953.jpeg"
+            alt="Professional Plumber at Work"
             className="w-full h-full object-cover" />
 
-          <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/70 to-black/50"></div>
+          <div className="absolute inset-0 bg-gradient-to-r from-white/95 via-white/85 to-white/70"></div>
         </div>
         
         <div className="container mx-auto px-4 relative z-10">
