@@ -349,19 +349,19 @@ const Home = () => {
       </section>
 
       {/* Booking Section */}
-      <section id="booking" className="py-20 bg-gradient-to-br from-gray-900 to-black text-white">
+      <section id="booking" className="py-20 bg-gray-50">
         <div className="container mx-auto px-4">
           <div className="max-w-2xl mx-auto">
             <div className="text-center mb-12">
-              <h2 className="text-4xl md:text-5xl font-bold mb-4">
+              <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
                 Book Your Service Now
               </h2>
-              <p className="text-xl text-gray-300">We'll call you back
+              <p className="text-xl text-gray-600">We'll call you back within 15 minutes
 
               </p>
             </div>
 
-            <Card className="bg-white/5 backdrop-blur-sm border-white/10">
+            <Card className="bg-white border-2 border-gray-200 shadow-xl">
               <CardContent className="p-8">
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div>
