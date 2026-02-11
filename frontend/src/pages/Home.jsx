@@ -145,10 +145,10 @@ const Home = () => {
                 24/7 Emergency Service
               </span>
             </div>
-            <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
+            <h1 className="text-5xl md:text-7xl font-bold text-gray-900 mb-6 leading-tight">
               Expert Drain & Plumbing Solutions
             </h1>
-            <p className="text-xl md:text-2xl text-gray-200 mb-8 leading-relaxed">
+            <p className="text-xl md:text-2xl text-gray-700 mb-8 leading-relaxed">
               Professional drain jetting, maintenance, and installation services. 
               Fast response, trusted by thousands.
             </p>
