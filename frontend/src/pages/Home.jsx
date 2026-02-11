@@ -33,66 +33,66 @@ const Home = () => {
   };
 
   const services = [
-    {
-      icon: <Wrench className="w-12 h-12" />,
-      title: 'Drain Jetting',
-      description: 'High-pressure water jetting to clear even the toughest blockages in your drainage system.'
-    },
-    {
-      icon: <CheckCircle className="w-12 h-12" />,
-      title: 'Drain Maintenance',
-      description: 'Regular maintenance services to keep your drains flowing smoothly and prevent future issues.'
-    },
-    {
-      icon: <Wrench className="w-12 h-12" />,
-      title: 'System Installation',
-      description: 'Professional installation of complete drain and water systems for new constructions and renovations.'
-    },
-    {
-      icon: <Shield className="w-12 h-12" />,
-      title: 'Emergency Repairs',
-      description: '24/7 emergency service for burst pipes, severe blockages, and urgent plumbing issues.'
-    },
-    {
-      icon: <CheckCircle className="w-12 h-12" />,
-      title: 'CCTV Inspections',
-      description: 'Advanced camera inspections to diagnose drain problems without unnecessary excavation.'
-    },
-    {
-      icon: <Wrench className="w-12 h-12" />,
-      title: 'Pipe Repairs',
-      description: 'Expert repair and replacement of damaged pipes using the latest techniques and materials.'
-    }
-  ];
+  {
+    icon: <Wrench className="w-12 h-12" />,
+    title: 'Drain Jetting',
+    description: 'High-pressure water jetting to clear even the toughest blockages in your drainage system.'
+  },
+  {
+    icon: <CheckCircle className="w-12 h-12" />,
+    title: 'Drain Maintenance',
+    description: 'Regular maintenance services to keep your drains flowing smoothly and prevent future issues.'
+  },
+  {
+    icon: <Wrench className="w-12 h-12" />,
+    title: 'System Installation',
+    description: 'Professional installation of complete drain and water systems for new constructions and renovations.'
+  },
+  {
+    icon: <Shield className="w-12 h-12" />,
+    title: 'Emergency Repairs',
+    description: '24/7 emergency service for burst pipes, severe blockages, and urgent plumbing issues.'
+  },
+  {
+    icon: <CheckCircle className="w-12 h-12" />,
+    title: 'CCTV Inspections',
+    description: 'Advanced camera inspections to diagnose drain problems without unnecessary excavation.'
+  },
+  {
+    icon: <Wrench className="w-12 h-12" />,
+    title: 'Pipe Repairs',
+    description: 'Expert repair and replacement of damaged pipes using the latest techniques and materials.'
+  }];
+
 
   const testimonials = [
-    {
-      name: 'Sarah Johnson',
-      text: 'Incredibly professional service! They cleared our blocked drain within an hour and explained everything clearly.',
-      rating: 5
-    },
-    {
-      name: 'Michael Chen',
-      text: 'Called them for an emergency at 10pm. They arrived within 30 minutes and fixed our burst pipe. Highly recommend!',
-      rating: 5
-    },
-    {
-      name: 'Emma Williams',
-      text: 'Fair pricing, excellent workmanship. The team was courteous and left everything spotless. Will definitely use again.',
-      rating: 5
-    }
-  ];
+  {
+    name: 'Sarah Johnson',
+    text: 'Incredibly professional service! They cleared our blocked drain within an hour and explained everything clearly.',
+    rating: 5
+  },
+  {
+    name: 'Michael Chen',
+    text: 'Called them for an emergency at 10pm. They arrived within 30 minutes and fixed our burst pipe. Highly recommend!',
+    rating: 5
+  },
+  {
+    name: 'Emma Williams',
+    text: 'Fair pricing, excellent workmanship. The team was courteous and left everything spotless. Will definitely use again.',
+    rating: 5
+  }];
+
 
   const serviceAreas = [
-    'Downtown District',
-    'North Suburbs',
-    'East Valley',
-    'West Hills',
-    'South Bay',
-    'Central Business District',
-    'Riverside Area',
-    'Airport District'
-  ];
+  'Downtown District',
+  'North Suburbs',
+  'East Valley',
+  'West Hills',
+  'South Bay',
+  'Central Business District',
+  'Riverside Area',
+  'Airport District'];
+
 
   return (
     <div className="min-h-screen bg-white">
@@ -102,17 +102,17 @@ const Home = () => {
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-2">
               <Wrench className="w-8 h-8 text-red-600" />
-              <h1 className="text-2xl font-bold text-white">Blocked Pipes</h1>
+              <h1 className="!font-extrabold !text-4xl text-white">Blocked Pipes</h1>
             </div>
             <div className="flex items-center space-x-4">
               <a href="tel:+1234567890" className="hidden md:flex items-center space-x-2 text-white hover:text-red-500 transition-colors">
                 <Phone className="w-5 h-5" />
                 <span className="font-semibold">+1 (234) 567-890</span>
               </a>
-              <Button 
+              <Button
                 className="bg-red-600 hover:bg-red-700 text-white font-semibold transition-all duration-300 hover:scale-105"
-                onClick={() => document.getElementById('booking').scrollIntoView({ behavior: 'smooth' })}
-              >
+                onClick={() => document.getElementById('booking').scrollIntoView({ behavior: 'smooth' })}>
+
                 Book Now
               </Button>
             </div>
@@ -123,11 +123,11 @@ const Home = () => {
       {/* Hero Section */}
       <section className="relative pt-24 pb-20 overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img 
+          <img
             src="https://images.unsplash.com/photo-1635221798248-8a3452ad07cd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBwbHVtYmVyfGVufDB8fHx8MTc3MDc5NDk0NXww&ixlib=rb-4.1.0&q=85"
             alt="Professional Plumbing"
-            className="w-full h-full object-cover"
-          />
+            className="w-full h-full object-cover" />
+
           <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/70 to-black/50"></div>
         </div>
         
@@ -146,19 +146,19 @@ const Home = () => {
               Fast response, trusted by thousands.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
-              <Button 
+              <Button
                 size="lg"
                 className="bg-red-600 hover:bg-red-700 text-white font-bold text-lg px-8 py-6 transition-all duration-300 hover:scale-105 hover:shadow-xl"
-                onClick={() => document.getElementById('booking').scrollIntoView({ behavior: 'smooth' })}
-              >
+                onClick={() => document.getElementById('booking').scrollIntoView({ behavior: 'smooth' })}>
+
                 Get Instant Quote
               </Button>
               <a href="tel:+1234567890">
-                <Button 
+                <Button
                   size="lg"
                   variant="outline"
-                  className="bg-transparent border-2 border-white text-white hover:bg-white hover:text-black font-bold text-lg px-8 py-6 transition-all duration-300"
-                >
+                  className="bg-transparent border-2 border-white text-white hover:bg-white hover:text-black font-bold text-lg px-8 py-6 transition-all duration-300">
+
                   <Phone className="w-5 h-5 mr-2" />
                   Call Now
                 </Button>
@@ -171,11 +171,11 @@ const Home = () => {
         <div className="container mx-auto px-4 relative z-10 mt-12">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
-              { icon: <Clock className="w-8 h-8" />, title: '24/7 Available', subtitle: 'Emergency Response' },
-              { icon: <Shield className="w-8 h-8" />, title: 'Certified Experts', subtitle: 'Licensed & Insured' },
-              { icon: <CheckCircle className="w-8 h-8" />, title: '5000+ Jobs', subtitle: 'Completed Successfully' }
-            ].map((stat, index) => (
-              <Card key={index} className="bg-white/10 backdrop-blur-md border-white/20 hover:bg-white/20 transition-all duration-300">
+            { icon: <Clock className="w-8 h-8" />, title: '24/7 Available', subtitle: 'Emergency Response' },
+            { icon: <Shield className="w-8 h-8" />, title: 'Certified Experts', subtitle: 'Licensed & Insured' },
+            { icon: <CheckCircle className="w-8 h-8" />, title: '5000+ Jobs', subtitle: 'Completed Successfully' }].
+            map((stat, index) =>
+            <Card key={index} className="bg-white/10 backdrop-blur-md border-white/20 hover:bg-white/20 transition-all duration-300">
                 <CardContent className="p-6 flex items-center space-x-4">
                   <div className="text-red-500">{stat.icon}</div>
                   <div>
@@ -184,7 +184,7 @@ const Home = () => {
                   </div>
                 </CardContent>
               </Card>
-            ))}
+            )}
           </div>
         </div>
       </section>
@@ -226,8 +226,8 @@ const Home = () => {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {services.map((service, index) => (
-              <Card key={index} className="group hover:shadow-2xl transition-all duration-300 border-2 border-transparent hover:border-red-600 bg-white">
+            {services.map((service, index) =>
+            <Card key={index} className="group hover:shadow-2xl transition-all duration-300 border-2 border-transparent hover:border-red-600 bg-white">
                 <CardContent className="p-8">
                   <div className="text-red-600 mb-4 group-hover:scale-110 transition-transform duration-300">
                     {service.icon}
@@ -236,7 +236,7 @@ const Home = () => {
                   <p className="text-gray-600 leading-relaxed">{service.description}</p>
                 </CardContent>
               </Card>
-            ))}
+            )}
           </div>
         </div>
       </section>
@@ -251,26 +251,26 @@ const Home = () => {
               </h2>
               <div className="space-y-6">
                 {[
-                  'Licensed and insured professionals',
-                  'Advanced equipment and techniques',
-                  'Transparent pricing with no hidden fees',
-                  'Same-day service available',
-                  'Satisfaction guaranteed',
-                  'Free quotes and inspections'
-                ].map((item, index) => (
-                  <div key={index} className="flex items-start space-x-3">
+                'Licensed and insured professionals',
+                'Advanced equipment and techniques',
+                'Transparent pricing with no hidden fees',
+                'Same-day service available',
+                'Satisfaction guaranteed',
+                'Free quotes and inspections'].
+                map((item, index) =>
+                <div key={index} className="flex items-start space-x-3">
                     <CheckCircle className="w-6 h-6 text-red-500 flex-shrink-0 mt-1" />
                     <span className="text-lg">{item}</span>
                   </div>
-                ))}
+                )}
               </div>
             </div>
             <div className="relative">
-              <img 
+              <img
                 src="https://images.unsplash.com/photo-1584516080914-2282ead7a02c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjBwbHVtYmVyfGVufDB8fHx8MTc3MDc5NDk0NXww&ixlib=rb-4.1.0&q=85"
                 alt="Professional Service"
-                className="rounded-lg shadow-2xl"
-              />
+                className="rounded-lg shadow-2xl" />
+
             </div>
           </div>
         </div>
@@ -289,19 +289,19 @@ const Home = () => {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {testimonials.map((testimonial, index) => (
-              <Card key={index} className="bg-white hover:shadow-xl transition-shadow duration-300">
+            {testimonials.map((testimonial, index) =>
+            <Card key={index} className="bg-white hover:shadow-xl transition-shadow duration-300">
                 <CardContent className="p-8">
                   <div className="flex mb-4">
-                    {[...Array(testimonial.rating)].map((_, i) => (
-                      <Star key={i} className="w-5 h-5 fill-red-600 text-red-600" />
-                    ))}
+                    {[...Array(testimonial.rating)].map((_, i) =>
+                  <Star key={i} className="w-5 h-5 fill-red-600 text-red-600" />
+                  )}
                   </div>
                   <p className="text-gray-700 mb-4 italic leading-relaxed">"{testimonial.text}"</p>
                   <p className="font-bold text-black">{testimonial.name}</p>
                 </CardContent>
               </Card>
-            ))}
+            )}
           </div>
         </div>
       </section>
@@ -321,15 +321,15 @@ const Home = () => {
           <div className="max-w-4xl mx-auto">
             <div className="bg-gradient-to-br from-gray-50 to-gray-100 rounded-2xl p-8 border-2 border-gray-200">
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                {serviceAreas.map((area, index) => (
-                  <div 
-                    key={index} 
-                    className="flex items-center space-x-2 p-3 bg-white rounded-lg hover:shadow-md transition-shadow duration-300 hover:border-red-500 border-2 border-transparent"
-                  >
+                {serviceAreas.map((area, index) =>
+                <div
+                  key={index}
+                  className="flex items-center space-x-2 p-3 bg-white rounded-lg hover:shadow-md transition-shadow duration-300 hover:border-red-500 border-2 border-transparent">
+
                     <MapPin className="w-5 h-5 text-red-600 flex-shrink-0" />
                     <span className="text-gray-800 font-medium">{area}</span>
                   </div>
-                ))}
+                )}
               </div>
               <div className="mt-8 text-center">
                 <p className="text-gray-600">
@@ -366,8 +366,8 @@ const Home = () => {
                       onChange={handleChange}
                       className="bg-white/10 border-white/20 text-white placeholder:text-gray-400"
                       placeholder="Your full name"
-                      required
-                    />
+                      required />
+
                   </div>
 
                   <div>
@@ -379,8 +379,8 @@ const Home = () => {
                       onChange={handleChange}
                       className="bg-white/10 border-white/20 text-white placeholder:text-gray-400"
                       placeholder="Your phone number"
-                      required
-                    />
+                      required />
+
                   </div>
 
                   <div>
@@ -391,8 +391,8 @@ const Home = () => {
                       value={formData.email}
                       onChange={handleChange}
                       className="bg-white/10 border-white/20 text-white placeholder:text-gray-400"
-                      placeholder="your.email@example.com"
-                    />
+                      placeholder="your.email@example.com" />
+
                   </div>
 
                   <div>
@@ -403,8 +403,8 @@ const Home = () => {
                       value={formData.address}
                       onChange={handleChange}
                       className="bg-white/10 border-white/20 text-white placeholder:text-gray-400"
-                      placeholder="Your service address"
-                    />
+                      placeholder="Your service address" />
+
                   </div>
 
                   <div>
@@ -414,8 +414,8 @@ const Home = () => {
                       value={formData.service}
                       onChange={handleChange}
                       className="w-full bg-white/10 border border-white/20 text-white rounded-md px-3 py-2"
-                      required
-                    >
+                      required>
+
                       <option value="" className="bg-gray-900">Select a service</option>
                       <option value="drain-jetting" className="bg-gray-900">Drain Jetting</option>
                       <option value="drain-maintenance" className="bg-gray-900">Drain Maintenance</option>
@@ -433,15 +433,15 @@ const Home = () => {
                       value={formData.message}
                       onChange={handleChange}
                       className="bg-white/10 border-white/20 text-white placeholder:text-gray-400 min-h-24"
-                      placeholder="Describe your plumbing issue..."
-                    />
+                      placeholder="Describe your plumbing issue..." />
+
                   </div>
 
-                  <Button 
+                  <Button
                     type="submit"
                     size="lg"
-                    className="w-full bg-red-600 hover:bg-red-700 text-white font-bold text-lg py-6 transition-all duration-300 hover:scale-105"
-                  >
+                    className="w-full bg-red-600 hover:bg-red-700 text-white font-bold text-lg py-6 transition-all duration-300 hover:scale-105">
+
                     Submit Booking Request
                   </Button>
                 </form>
@@ -499,8 +499,8 @@ const Home = () => {
           </div>
         </div>
       </footer>
-    </div>
-  );
+    </div>);
+
 };
 
 export default Home;
