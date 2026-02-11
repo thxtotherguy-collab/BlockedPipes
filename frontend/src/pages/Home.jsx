@@ -249,11 +249,11 @@ const Home = () => {
       </section>
 
       {/* Why Choose Us */}
-      <section className="py-20 bg-black text-white">
+      <section className="py-20 bg-white">
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-4xl md:text-5xl font-bold mb-6">
+              <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
                 Why Choose Blocked Pipes?
               </h2>
               <div className="space-y-6">
@@ -266,8 +266,8 @@ const Home = () => {
                 'Free quotes and inspections'].
                 map((item, index) =>
                 <div key={index} className="flex items-start space-x-3">
-                    <CheckCircle className="w-6 h-6 text-red-500 flex-shrink-0 mt-1" />
-                    <span className="text-lg">{item}</span>
+                    <CheckCircle className="w-6 h-6 text-red-600 flex-shrink-0 mt-1" />
+                    <span className="text-lg text-gray-700">{item}</span>
                   </div>
                 )}
               </div>
@@ -276,7 +276,7 @@ const Home = () => {
               <img
                 src="https://images.unsplash.com/photo-1584516080914-2282ead7a02c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjBwbHVtYmVyfGVufDB8fHx8MTc3MDc5NDk0NXww&ixlib=rb-4.1.0&q=85"
                 alt="Professional Service"
-                className="rounded-lg shadow-2xl" />
+                className="rounded-lg shadow-2xl border-4 border-gray-100" />
 
             </div>
           </div>
