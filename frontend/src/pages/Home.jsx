@@ -420,26 +420,26 @@ const Home = () => {
                       name="service"
                       value={formData.service}
                       onChange={handleChange}
-                      className="w-full bg-white/10 border border-white/20 text-white rounded-md px-3 py-2"
+                      className="w-full bg-white border border-gray-300 text-gray-900 rounded-md px-3 py-2"
                       required>
 
-                      <option value="" className="bg-gray-900">Select a service</option>
-                      <option value="drain-jetting" className="bg-gray-900">Drain Jetting</option>
-                      <option value="drain-maintenance" className="bg-gray-900">Drain Maintenance</option>
-                      <option value="system-installation" className="bg-gray-900">System Installation</option>
-                      <option value="emergency-repair" className="bg-gray-900">Emergency Repair</option>
-                      <option value="cctv-inspection" className="bg-gray-900">CCTV Inspection</option>
-                      <option value="pipe-repair" className="bg-gray-900">Pipe Repair</option>
+                      <option value="">Select a service</option>
+                      <option value="drain-jetting">Drain Jetting</option>
+                      <option value="drain-maintenance">Drain Maintenance</option>
+                      <option value="system-installation">System Installation</option>
+                      <option value="emergency-repair">Emergency Repair</option>
+                      <option value="cctv-inspection">CCTV Inspection</option>
+                      <option value="pipe-repair">Pipe Repair</option>
                     </select>
                   </div>
 
                   <div>
-                    <label className="block text-sm font-semibold mb-2 text-white">Additional Details</label>
+                    <label className="block text-sm font-semibold mb-2 text-gray-900">Additional Details</label>
                     <Textarea
                       name="message"
                       value={formData.message}
                       onChange={handleChange}
-                      className="bg-white/10 border-white/20 text-white placeholder:text-gray-400 min-h-24"
+                      className="bg-white border-gray-300 text-gray-900 placeholder:text-gray-500 min-h-24"
                       placeholder="Describe your plumbing issue..." />
 
                   </div>
