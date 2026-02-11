@@ -98,11 +98,18 @@ const Home = () => {
     <div className="min-h-screen bg-white">
       {/* Header */}
       <header className="fixed top-0 left-0 right-0 z-50 bg-black/95 backdrop-blur-sm border-b border-red-900/20">
-        <div className="container mx-auto px-4 py-4">
+        <div className="container mx-auto px-4 py-3">
           <div className="flex items-center justify-between">
-            <div className="flex items-center space-x-2">
-              <Wrench className="w-8 h-8 text-red-600" />
-              <h1 className="!font-extrabold !text-4xl text-white">Blocked Pipes</h1>
+            <div className="flex items-center space-x-4">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_plumb-solution/artifacts/m9te9eee_Blocked%20Pipes%20symbol%20Logo.jpg" 
+                alt="Blocked Pipes Logo" 
+                className="h-24 w-24 object-contain"
+              />
+              <div className="flex flex-col">
+                <h1 className="text-2xl font-bold text-white leading-tight">Blocked Pipes</h1>
+                <p className="text-sm text-gray-300 leading-tight">High-Pressure Jetting. Low-Stress Living</p>
+              </div>
             </div>
             <div className="flex items-center space-x-4">
               <a href="tel:+1234567890" className="hidden md:flex items-center space-x-2 text-white hover:text-red-500 transition-colors">
