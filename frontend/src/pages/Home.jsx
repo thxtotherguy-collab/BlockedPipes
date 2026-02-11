@@ -349,8 +349,8 @@ const Home = () => {
               <h2 className="text-4xl md:text-5xl font-bold mb-4">
                 Book Your Service Now
               </h2>
-              <p className="text-xl text-gray-300">
-                We'll call you back within 15 minutes
+              <p className="text-xl text-gray-300">We'll call you back
+
               </p>
             </div>
 
