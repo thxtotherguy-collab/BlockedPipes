@@ -456,9 +456,16 @@ const Home = () => {
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
             <div>
-              <div className="flex items-center space-x-2 mb-4">
-                <Wrench className="w-6 h-6 text-red-600" />
-                <h3 className="text-xl font-bold">Blocked Pipes</h3>
+              <div className="flex items-center space-x-3 mb-4">
+                <img 
+                  src="https://customer-assets.emergentagent.com/job_plumb-solution/artifacts/m9te9eee_Blocked%20Pipes%20symbol%20Logo.jpg" 
+                  alt="Blocked Pipes Logo" 
+                  className="h-12 w-12 object-contain"
+                />
+                <div>
+                  <h3 className="text-xl font-bold">Blocked Pipes</h3>
+                  <p className="text-xs text-gray-400">High-Pressure Jetting. Low-Stress Living</p>
+                </div>
               </div>
               <p className="text-gray-400">
                 Your trusted partner for all plumbing and drainage solutions. Available 24/7 for emergencies.
