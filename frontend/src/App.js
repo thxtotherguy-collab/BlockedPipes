@@ -9,6 +9,8 @@ import LeakRepairsPage from "./pages/services/LeakRepairsPage";
 import BurstPipesPage from "./pages/services/BurstPipesPage";
 import GeyserRepairsPage from "./pages/services/GeyserRepairsPage";
 import ToiletRepairsPage from "./pages/services/ToiletRepairsPage";
+import TapRepairsPage from "./pages/services/TapRepairsPage";
+import BathroomPlumbingPage from "./pages/services/BathroomPlumbingPage";
 import AboutPage from "./pages/AboutPage";
 import ContactPage from "./pages/ContactPage";
 import ReviewsPage from "./pages/ReviewsPage";
@@ -26,10 +28,12 @@ function App() {
           <Route path="/services/burst-pipes" element={<BurstPipesPage />} />
           <Route path="/services/geyser-repairs" element={<GeyserRepairsPage />} />
           <Route path="/services/toilet-repairs" element={<ToiletRepairsPage />} />
+          <Route path="/services/tap-repairs" element={<TapRepairsPage />} />
+          <Route path="/services/bathroom-plumbing" element={<BathroomPlumbingPage />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/reviews" element={<ReviewsPage />} />
-          {/* 4 more service pages + blog section coming */}
+          {/* Kitchen + Commercial pages + Blog coming next */}
         </Routes>
       </BrowserRouter>
       <Toaster position="top-right" />
