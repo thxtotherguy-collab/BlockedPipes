@@ -26,39 +26,37 @@ import PlumberCostJohannesburg from "./pages/blog/PlumberCostJohannesburg";
 
 function App() {
   return (
-    <HelmetProvider>
-      <div className="App">
-        <BrowserRouter>
-          <Routes>
-            <Route path="/" element={<HomePage />} />
-            {/* All 11 Service Pages */}
-            <Route path="/services/blocked-drains" element={<BlockedDrainsPage />} />
-            <Route path="/services/drain-jetting" element={<DrainJettingPage />} />
-            <Route path="/services/emergency-plumbing" element={<EmergencyPlumbingPage />} />
-            <Route path="/services/leak-repairs" element={<LeakRepairsPage />} />
-            <Route path="/services/burst-pipes" element={<BurstPipesPage />} />
-            <Route path="/services/geyser-repairs" element={<GeyserRepairsPage />} />
-            <Route path="/services/toilet-repairs" element={<ToiletRepairsPage />} />
-            <Route path="/services/tap-repairs" element={<TapRepairsPage />} />
-            <Route path="/services/bathroom-plumbing" element={<BathroomPlumbingPage />} />
-            <Route path="/services/kitchen-plumbing" element={<KitchenPlumbingPage />} />
-            <Route path="/services/commercial-plumbing" element={<CommercialPlumbingPage />} />
-            {/* Support Pages */}
-            <Route path="/about" element={<AboutPage />} />
-            <Route path="/contact" element={<ContactPage />} />
-            <Route path="/reviews" element={<ReviewsPage />} />
-            {/* Blog Pages */}
-            <Route path="/blog" element={<BlogPage />} />
-            <Route path="/blog/unblock-drain-johannesburg" element={<UnblockDrainJohannesburg />} />
-            <Route path="/blog/burst-pipe-signs" element={<BurstPipeSigns />} />
-            <Route path="/blog/causes-of-blocked-drains-johannesburg" element={<CausesOfBlockedDrains />} />
-            <Route path="/blog/drain-jetting-vs-snaking" element={<DrainJettingVsSnaking />} />
-            <Route path="/blog/plumber-cost-johannesburg" element={<PlumberCostJohannesburg />} />
-          </Routes>
-        </BrowserRouter>
-        <Toaster position="top-right" />
-      </div>
-    </HelmetProvider>
+    <div className="App">
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          {/* All 11 Service Pages */}
+          <Route path="/services/blocked-drains" element={<BlockedDrainsPage />} />
+          <Route path="/services/drain-jetting" element={<DrainJettingPage />} />
+          <Route path="/services/emergency-plumbing" element={<EmergencyPlumbingPage />} />
+          <Route path="/services/leak-repairs" element={<LeakRepairsPage />} />
+          <Route path="/services/burst-pipes" element={<BurstPipesPage />} />
+          <Route path="/services/geyser-repairs" element={<GeyserRepairsPage />} />
+          <Route path="/services/toilet-repairs" element={<ToiletRepairsPage />} />
+          <Route path="/services/tap-repairs" element={<TapRepairsPage />} />
+          <Route path="/services/bathroom-plumbing" element={<BathroomPlumbingPage />} />
+          <Route path="/services/kitchen-plumbing" element={<KitchenPlumbingPage />} />
+          <Route path="/services/commercial-plumbing" element={<CommercialPlumbingPage />} />
+          {/* Support Pages */}
+          <Route path="/about" element={<AboutPage />} />
+          <Route path="/contact" element={<ContactPage />} />
+          <Route path="/reviews" element={<ReviewsPage />} />
+          {/* Blog Pages */}
+          <Route path="/blog" element={<BlogPage />} />
+          <Route path="/blog/unblock-drain-johannesburg" element={<UnblockDrainJohannesburg />} />
+          <Route path="/blog/burst-pipe-signs" element={<BurstPipeSigns />} />
+          <Route path="/blog/causes-of-blocked-drains-johannesburg" element={<CausesOfBlockedDrains />} />
+          <Route path="/blog/drain-jetting-vs-snaking" element={<DrainJettingVsSnaking />} />
+          <Route path="/blog/plumber-cost-johannesburg" element={<PlumberCostJohannesburg />} />
+        </Routes>
+      </BrowserRouter>
+      <Toaster position="top-right" />
+    </div>
   );
 }
 
