@@ -128,11 +128,6 @@ const HomePage = () => {
 
   return (
     <div className="min-h-screen bg-white">
-      <SEO 
-        title="Professional Plumbing Services Johannesburg"
-        description="Fast, affordable plumbing services in Johannesburg. 24/7 emergency plumber for blocked drains, burst pipes, geyser repairs & more. Call +27 82 412 0035 for same-day service."
-      />
-      <LocalBusinessSchema />
       <Navigation />
       <StickyCTA />
 
