@@ -135,11 +135,13 @@ Build a multi-page SEO-optimized website for Blocked Pipes plumbing company to i
 
 ## Prioritized Backlog
 
-### P0 Features (High Priority)
-1. **Backend Contact Form**
+### ✅ P0 Features - COMPLETED
+1. **Backend Contact Form** ✅
    - FastAPI endpoint: POST `/api/bookings`
    - MongoDB storage for form submissions
-   - Email notifications to admin
+   - Full CRUD API (GET, POST, PATCH, DELETE)
+   - Form validation (name, phone required)
+   - Success/error handling with toast notifications
 
 ### P1 Features (Medium Priority)
 1. **Admin Dashboard**
@@ -147,11 +149,15 @@ Build a multi-page SEO-optimized website for Blocked Pipes plumbing company to i
    - Mark bookings as pending/confirmed/completed
    - Filter by date, service type
 
-2. **Google Reviews Integration**
+2. **Email Notifications**
+   - Send email to admin on new booking
+   - Send confirmation email to customer
+
+3. **Google Reviews Integration**
    - Display real customer testimonials dynamically
    - Google Places API integration
 
-3. **Interactive Service Areas Map**
+4. **Interactive Service Areas Map**
    - Google Maps integration
    - Service area checker by suburb
 
@@ -169,8 +175,16 @@ Build a multi-page SEO-optimized website for Blocked Pipes plumbing company to i
 - **UI Components**: embla-carousel-react, embla-carousel-autoplay
 - **Routing**: react-router-dom
 - **Icons**: Lucide React
-- **Backend**: FastAPI (Python) - not yet implemented
-- **Database**: MongoDB - not yet implemented
+- **Backend**: FastAPI (Python)
+- **Database**: MongoDB
+
+## API Endpoints
+- `GET /api/` - API health check
+- `POST /api/bookings` - Create new booking
+- `GET /api/bookings` - List all bookings (filter by status)
+- `GET /api/bookings/{id}` - Get specific booking
+- `PATCH /api/bookings/{id}` - Update booking status
+- `DELETE /api/bookings/{id}` - Delete booking
 
 ## File Structure
 ```
