@@ -150,7 +150,7 @@ const Home = () => {
               <CarouselItem className="h-full">
                 <img
                   src="https://images.pexels.com/photos/7859953/pexels-photo-7859953.jpeg"
-                  alt="Professional Plumber at Work"
+                  alt="Professional Plumbing Tools"
                   className="w-full h-full object-cover"
                 />
               </CarouselItem>
@@ -158,20 +158,6 @@ const Home = () => {
                 <img
                   src="https://images.unsplash.com/photo-1635221798248-8a3452ad07cd"
                   alt="Expert Plumbing Installation"
-                  className="w-full h-full object-cover"
-                />
-              </CarouselItem>
-              <CarouselItem className="h-full">
-                <img
-                  src="https://images.unsplash.com/photo-1624101910729-b4f4371ff265"
-                  alt="Professional Service"
-                  className="w-full h-full object-cover"
-                />
-              </CarouselItem>
-              <CarouselItem className="h-full">
-                <img
-                  src="https://images.unsplash.com/photo-1604118600242-e7a6d23ec3a9"
-                  alt="Certified Professional"
                   className="w-full h-full object-cover"
                 />
               </CarouselItem>
