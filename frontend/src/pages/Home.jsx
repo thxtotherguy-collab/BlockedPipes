@@ -134,11 +134,56 @@ const Home = () => {
       {/* Hero Section */}
       <section className="relative pt-24 pb-20 overflow-hidden bg-white">
         <div className="absolute inset-0 z-0">
-          <img
-            src="https://images.pexels.com/photos/7859953/pexels-photo-7859953.jpeg"
-            alt="Professional Plumber at Work"
-            className="w-full h-full object-cover" />
-
+          <Carousel
+            opts={{
+              align: "start",
+              loop: true,
+            }}
+            plugins={[
+              Autoplay({
+                delay: 4000,
+              }),
+            ]}
+            className="w-full h-full"
+          >
+            <CarouselContent className="h-full">
+              <CarouselItem className="h-full">
+                <img
+                  src="https://images.pexels.com/photos/7859953/pexels-photo-7859953.jpeg"
+                  alt="Professional Plumber at Work"
+                  className="w-full h-full object-cover"
+                />
+              </CarouselItem>
+              <CarouselItem className="h-full">
+                <img
+                  src="https://images.unsplash.com/photo-1635221798248-8a3452ad07cd"
+                  alt="Expert Plumbing Installation"
+                  className="w-full h-full object-cover"
+                />
+              </CarouselItem>
+              <CarouselItem className="h-full">
+                <img
+                  src="https://images.unsplash.com/photo-1624101910729-b4f4371ff265"
+                  alt="Professional Service"
+                  className="w-full h-full object-cover"
+                />
+              </CarouselItem>
+              <CarouselItem className="h-full">
+                <img
+                  src="https://images.unsplash.com/photo-1604118600242-e7a6d23ec3a9"
+                  alt="Certified Professional"
+                  className="w-full h-full object-cover"
+                />
+              </CarouselItem>
+              <CarouselItem className="h-full">
+                <img
+                  src="https://images.unsplash.com/photo-1581166418878-11f0dde922c2"
+                  alt="Professional Equipment"
+                  className="w-full h-full object-cover"
+                />
+              </CarouselItem>
+            </CarouselContent>
+          </Carousel>
           <div className="absolute inset-0 bg-gradient-to-r from-white/95 via-white/85 to-white/70"></div>
         </div>
         
