@@ -3,6 +3,15 @@ html {
     scroll-behavior: smooth;
 }
 
+/* Hero carousel full height */
+.embla__container {
+    height: 100%;
+}
+
+.embla__slide {
+    height: 100%;
+}
+
 /* Custom selection color */
 ::selection {
     background-color: #dc2626;
