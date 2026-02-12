@@ -276,12 +276,96 @@ const Home = () => {
                 )}
               </div>
             </div>
-            <div className="relative">
-              <img
-                src="https://images.unsplash.com/photo-1584516080914-2282ead7a02c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjBwbHVtYmVyfGVufDB8fHx8MTc3MDc5NDk0NXww&ixlib=rb-4.1.0&q=85"
-                alt="Professional Service"
-                className="rounded-lg shadow-2xl border-4 border-gray-100" />
-
+            <div className="relative px-12">
+              <Carousel
+                opts={{
+                  align: "start",
+                  loop: true,
+                }}
+                plugins={[
+                  Autoplay({
+                    delay: 3000,
+                  }),
+                ]}
+                className="w-full"
+              >
+                <CarouselContent>
+                  <CarouselItem>
+                    <div className="relative">
+                      <img
+                        src="https://images.unsplash.com/photo-1635221798248-8a3452ad07cd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBwbHVtYmVyfGVufDB8fHx8MTc3MDg3ODU2OXww&ixlib=rb-4.1.0&q=85"
+                        alt="Licensed and insured professionals"
+                        className="rounded-lg shadow-2xl border-4 border-gray-100 w-full h-96 object-cover"
+                      />
+                      <div className="absolute bottom-4 left-4 right-4 bg-black/70 backdrop-blur-sm text-white p-3 rounded">
+                        <p className="font-semibold text-sm">Licensed & Insured Professionals</p>
+                      </div>
+                    </div>
+                  </CarouselItem>
+                  <CarouselItem>
+                    <div className="relative">
+                      <img
+                        src="https://images.unsplash.com/photo-1454988501794-2992f706932e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwyfHxwbHVtYmluZyUyMHRvb2xzfGVufDB8fHx8MTc3MDc2Mzg2OXww&ixlib=rb-4.1.0&q=85"
+                        alt="Advanced equipment and techniques"
+                        className="rounded-lg shadow-2xl border-4 border-gray-100 w-full h-96 object-cover"
+                      />
+                      <div className="absolute bottom-4 left-4 right-4 bg-black/70 backdrop-blur-sm text-white p-3 rounded">
+                        <p className="font-semibold text-sm">Advanced Equipment & Techniques</p>
+                      </div>
+                    </div>
+                  </CarouselItem>
+                  <CarouselItem>
+                    <div className="relative">
+                      <img
+                        src="https://images.unsplash.com/photo-1759310610325-2c7cb621e5e3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHwxfHxoYW5kc2hha2UlMjB0cnVzdHxlbnwwfHx8fDE3NzA4Nzg1OTF8MA&ixlib=rb-4.1.0&q=85"
+                        alt="Transparent pricing"
+                        className="rounded-lg shadow-2xl border-4 border-gray-100 w-full h-96 object-cover"
+                      />
+                      <div className="absolute bottom-4 left-4 right-4 bg-black/70 backdrop-blur-sm text-white p-3 rounded">
+                        <p className="font-semibold text-sm">Transparent Pricing - No Hidden Fees</p>
+                      </div>
+                    </div>
+                  </CarouselItem>
+                  <CarouselItem>
+                    <div className="relative">
+                      <img
+                        src="https://images.unsplash.com/photo-1742069028920-c2acf52aaa9e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHw0fHxlbWVyZ2VuY3klMjBzZXJ2aWNlfGVufDB8fHx8MTc3MDg3ODU4MXww&ixlib=rb-4.1.0&q=85"
+                        alt="Same-day service"
+                        className="rounded-lg shadow-2xl border-4 border-gray-100 w-full h-96 object-cover"
+                      />
+                      <div className="absolute bottom-4 left-4 right-4 bg-black/70 backdrop-blur-sm text-white p-3 rounded">
+                        <p className="font-semibold text-sm">Same-Day Service Available</p>
+                      </div>
+                    </div>
+                  </CarouselItem>
+                  <CarouselItem>
+                    <div className="relative">
+                      <img
+                        src="https://images.pexels.com/photos/8486978/pexels-photo-8486978.jpeg"
+                        alt="Satisfaction guaranteed"
+                        className="rounded-lg shadow-2xl border-4 border-gray-100 w-full h-96 object-cover"
+                      />
+                      <div className="absolute bottom-4 left-4 right-4 bg-black/70 backdrop-blur-sm text-white p-3 rounded">
+                        <p className="font-semibold text-sm">Satisfaction Guaranteed</p>
+                      </div>
+                    </div>
+                  </CarouselItem>
+                  <CarouselItem>
+                    <div className="relative">
+                      <img
+                        src="https://images.pexels.com/photos/7859953/pexels-photo-7859953.jpeg"
+                        alt="Free quotes and inspections"
+                        className="rounded-lg shadow-2xl border-4 border-gray-100 w-full h-96 object-cover"
+                      />
+                      <div className="absolute bottom-4 left-4 right-4 bg-black/70 backdrop-blur-sm text-white p-3 rounded">
+                        <p className="font-semibold text-sm">Free Quotes & Inspections</p>
+                      </div>
+                    </div>
+                  </CarouselItem>
+                </CarouselContent>
+                <CarouselPrevious className="bg-white hover:bg-gray-100 text-gray-900 border-2 border-red-600" />
+                <CarouselNext className="bg-white hover:bg-gray-100 text-gray-900 border-2 border-red-600" />
+              </Carousel>
             </div>
           </div>
         </div>
