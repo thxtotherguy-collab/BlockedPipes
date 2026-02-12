@@ -11,6 +11,8 @@ import GeyserRepairsPage from "./pages/services/GeyserRepairsPage";
 import ToiletRepairsPage from "./pages/services/ToiletRepairsPage";
 import TapRepairsPage from "./pages/services/TapRepairsPage";
 import BathroomPlumbingPage from "./pages/services/BathroomPlumbingPage";
+import KitchenPlumbingPage from "./pages/services/KitchenPlumbingPage";
+import CommercialPlumbingPage from "./pages/services/CommercialPlumbingPage";
 import AboutPage from "./pages/AboutPage";
 import ContactPage from "./pages/ContactPage";
 import ReviewsPage from "./pages/ReviewsPage";
@@ -21,6 +23,7 @@ function App() {
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<HomePage />} />
+          {/* All 11 Service Pages */}
           <Route path="/services/blocked-drains" element={<BlockedDrainsPage />} />
           <Route path="/services/drain-jetting" element={<DrainJettingPage />} />
           <Route path="/services/emergency-plumbing" element={<EmergencyPlumbingPage />} />
@@ -30,10 +33,13 @@ function App() {
           <Route path="/services/toilet-repairs" element={<ToiletRepairsPage />} />
           <Route path="/services/tap-repairs" element={<TapRepairsPage />} />
           <Route path="/services/bathroom-plumbing" element={<BathroomPlumbingPage />} />
+          <Route path="/services/kitchen-plumbing" element={<KitchenPlumbingPage />} />
+          <Route path="/services/commercial-plumbing" element={<CommercialPlumbingPage />} />
+          {/* Support Pages */}
           <Route path="/about" element={<AboutPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/reviews" element={<ReviewsPage />} />
-          {/* Kitchen + Commercial pages + Blog coming next */}
+          {/* Blog section coming */}
         </Routes>
       </BrowserRouter>
       <Toaster position="top-right" />
