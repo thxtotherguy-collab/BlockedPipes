@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Phone, MessageCircle, Mail, MapPin, Clock } from 'lucide-react';
+import { Phone, MessageCircle, Mail, MapPin, Clock, Loader2 } from 'lucide-react';
 import { Button } from '../components/ui/button';
 import { Input } from '../components/ui/input';
 import { Textarea } from '../components/ui/textarea';
@@ -9,6 +9,8 @@ import Navigation from '../components/Navigation';
 import Footer from '../components/Footer';
 import StickyCTA from '../components/StickyCTA';
 
+const API_URL = process.env.REACT_APP_BACKEND_URL;
+
 const ContactPage = () => {
   const [formData, setFormData] = useState({
     name: '',
@@ -17,16 +19,44 @@ const ContactPage = () => {
     service: '',
     message: ''
   });
+  const [isSubmitting, setIsSubmitting] = useState(false);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     if (!formData.name || !formData.phone) {
       toast.error('Please fill in all required fields');
       return;
     }
-    // Mock submission - in production this would send to backend
-    toast.success('Message sent! We\'ll contact you within 15 minutes.');
-    setFormData({ name: '', phone: '', email: '', service: '', message: '' });
+
+    setIsSubmitting(true);
+    
+    try {
+      const response = await fetch(`${API_URL}/api/bookings`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          name: formData.name,
+          phone: formData.phone,
+          email: formData.email || null,
+          service: formData.service || null,
+          message: formData.message || null,
+        }),
+      });
+
+      if (!response.ok) {
+        throw new Error('Failed to submit booking');
+      }
+
+      toast.success('Message sent! We\'ll contact you within 15 minutes.');
+      setFormData({ name: '', phone: '', email: '', service: '', message: '' });
+    } catch (error) {
+      console.error('Booking submission error:', error);
+      toast.error('Failed to send message. Please try calling us directly.');
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const handleChange = (e) => {
