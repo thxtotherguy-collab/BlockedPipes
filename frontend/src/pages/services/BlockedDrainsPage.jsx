@@ -7,7 +7,6 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '..
 import Navigation from '../../components/Navigation';
 import Footer from '../../components/Footer';
 import StickyCTA from '../../components/StickyCTA';
-import SEO, { ServiceSchema } from '../../components/SEO';
 
 const BlockedDrainsPage = () => {
   const relatedServices = [
