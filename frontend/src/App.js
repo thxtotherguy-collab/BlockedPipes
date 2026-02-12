@@ -5,6 +5,11 @@ import HomePage from "./pages/HomePage";
 import BlockedDrainsPage from "./pages/services/BlockedDrainsPage";
 import DrainJettingPage from "./pages/services/DrainJettingPage";
 import EmergencyPlumbingPage from "./pages/services/EmergencyPlumbingPage";
+import LeakRepairsPage from "./pages/services/LeakRepairsPage";
+import BurstPipesPage from "./pages/services/BurstPipesPage";
+import AboutPage from "./pages/AboutPage";
+import ContactPage from "./pages/ContactPage";
+import ReviewsPage from "./pages/ReviewsPage";
 
 function App() {
   return (
@@ -15,7 +20,12 @@ function App() {
           <Route path="/services/blocked-drains" element={<BlockedDrainsPage />} />
           <Route path="/services/drain-jetting" element={<DrainJettingPage />} />
           <Route path="/services/emergency-plumbing" element={<EmergencyPlumbingPage />} />
-          {/* Remaining service pages to be added */}
+          <Route path="/services/leak-repairs" element={<LeakRepairsPage />} />
+          <Route path="/services/burst-pipes" element={<BurstPipesPage />} />
+          <Route path="/about" element={<AboutPage />} />
+          <Route path="/contact" element={<ContactPage />} />
+          <Route path="/reviews" element={<ReviewsPage />} />
+          {/* Remaining service pages - template ready to duplicate */}
         </Routes>
       </BrowserRouter>
       <Toaster position="top-right" />
