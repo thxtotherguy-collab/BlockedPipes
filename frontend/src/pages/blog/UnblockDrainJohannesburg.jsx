@@ -5,10 +5,29 @@ import { Button } from '../../components/ui/button';
 import Navigation from '../../components/Navigation';
 import Footer from '../../components/Footer';
 import StickyCTA from '../../components/StickyCTA';
+import SEO, { ArticleSchema, BreadcrumbSchema } from '../../components/SEO';
 
 const UnblockDrainJohannesburg = () => {
   return (
     <div className="min-h-screen bg-white">
+      <SEO 
+        title="How to Unblock a Drain in Johannesburg"
+        description="Learn effective DIY methods to clear minor drain blockages and when to call a professional plumber in Johannesburg. Expert tips from local plumbing specialists."
+        type="article"
+        article={{ publishedTime: '2024-12-10', section: 'DIY Tips' }}
+      />
+      <ArticleSchema 
+        title="How to Unblock a Drain in Johannesburg: DIY Tips & When to Call a Professional"
+        description="Learn effective DIY methods to clear minor drain blockages and when to call a professional plumber in Johannesburg."
+        datePublished="2024-12-10"
+        image="https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=1200&q=80"
+        url="https://blockedpipes.co.za/blog/unblock-drain-johannesburg"
+      />
+      <BreadcrumbSchema items={[
+        { name: 'Home', url: 'https://blockedpipes.co.za' },
+        { name: 'Blog', url: 'https://blockedpipes.co.za/blog' },
+        { name: 'How to Unblock a Drain', url: 'https://blockedpipes.co.za/blog/unblock-drain-johannesburg' }
+      ]} />
       <Navigation />
       <StickyCTA />
 
