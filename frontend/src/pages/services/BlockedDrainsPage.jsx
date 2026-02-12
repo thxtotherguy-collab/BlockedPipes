@@ -41,15 +41,6 @@ const BlockedDrainsPage = () => {
 
   return (
     <div className="min-h-screen bg-white">
-      <SEO 
-        title="Blocked Drain Unblocking Johannesburg"
-        description="Fast, professional blocked drain clearing in Johannesburg. 24/7 emergency service. High-pressure jetting, CCTV inspections. Call +27 82 412 0035 for same-day service."
-      />
-      <ServiceSchema 
-        serviceName="Blocked Drain Unblocking Johannesburg"
-        serviceDescription="Professional blocked drain clearing services across Johannesburg. We use high-pressure water jetting to clear all types of blockages including toilets, sinks, and main sewer lines."
-        serviceUrl="https://blockedpipes.co.za/services/blocked-drains"
-      />
       <Navigation />
       <StickyCTA />
 
