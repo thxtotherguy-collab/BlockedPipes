@@ -9,6 +9,7 @@ import Autoplay from 'embla-carousel-autoplay';
 import Navigation from '../components/Navigation';
 import Footer from '../components/Footer';
 import StickyCTA from '../components/StickyCTA';
+import SEO, { LocalBusinessSchema } from '../components/SEO';
 
 const HomePage = () => {
   const services = [
