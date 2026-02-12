@@ -1,16 +1,18 @@
 # Blocked Pipes - Product Requirements Document
 
 ## Original Problem Statement
-Design a one-page landing page for Blocked Pipes, a plumbing and drain jetting company aimed at people looking to clean, maintain and build drain/water systems. The style should be minimalist and bold with a trustworthy and professional atmosphere. Include vibrant red and black to enhance the emotional impact.
+Build a multi-page SEO-optimized website for Blocked Pipes plumbing company to improve local SEO rankings in Johannesburg, South Africa. The website structure must align with Google Business Profile optimization.
 
 **Key Requirements:**
-- Minimalist and bold design
-- Red and black color scheme
-- Professional plumbing/drain jetting work photos
-- Full booking system with backend (form submissions saved to database)
-- Phone/WhatsApp click-to-call buttons
-- Service areas map
-- Reference site: drainsurgeon.co.za
+- Multi-page SEO website targeting "Plumbing Johannesburg" keywords
+- 10-section homepage layout (Hero, Service Highlights, Why Choose Us, Service Areas, etc.)
+- 11 individual SEO-optimized service pages
+- Support pages: About, Contact, Reviews
+- Blog section with 5 SEO-focused starter articles
+- Local Business schema implementation
+- Consistent NAP (Name, Address, Phone) formatting
+- Mobile-first design with sticky Call and WhatsApp CTAs
+- Contact: +27 82 412 0035, info@blockedpipes.co.za, 47 Outspan Rd, Morningside, Sandton, 2057
 
 ## User Personas
 1. **Emergency Customer**: Homeowner with urgent plumbing issue needing immediate service
