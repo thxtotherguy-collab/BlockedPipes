@@ -1,11 +1,13 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Phone, Wrench, Clock, Shield, CheckCircle, MapPin, Star } from 'lucide-react';
 import { Button } from '../components/ui/button';
 import { Input } from '../components/ui/input';
 import { Textarea } from '../components/ui/textarea';
 import { Card, CardContent } from '../components/ui/card';
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '../components/ui/carousel';
 import { toast } from 'sonner';
 import { saveMockBooking } from '../utils/mock';
+import Autoplay from 'embla-carousel-autoplay';
 
 const Home = () => {
   const [formData, setFormData] = useState({
