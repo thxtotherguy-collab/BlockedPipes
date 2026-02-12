@@ -43,7 +43,7 @@ const BurstPipeSigns = () => {
 
             {/* Featured Image */}
             <img 
-              src="https://images.unsplash.com/photo-504328345606-18bbc8c9d7d1?w=1200&q=80"
+              src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=1200&q=80"
               alt="Burst pipe water damage"
               className="w-full rounded-lg mb-8"
             />
