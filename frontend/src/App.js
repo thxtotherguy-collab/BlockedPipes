@@ -16,6 +16,13 @@ import CommercialPlumbingPage from "./pages/services/CommercialPlumbingPage";
 import AboutPage from "./pages/AboutPage";
 import ContactPage from "./pages/ContactPage";
 import ReviewsPage from "./pages/ReviewsPage";
+// Blog Pages
+import BlogPage from "./pages/BlogPage";
+import UnblockDrainJohannesburg from "./pages/blog/UnblockDrainJohannesburg";
+import BurstPipeSigns from "./pages/blog/BurstPipeSigns";
+import CausesOfBlockedDrains from "./pages/blog/CausesOfBlockedDrains";
+import DrainJettingVsSnaking from "./pages/blog/DrainJettingVsSnaking";
+import PlumberCostJohannesburg from "./pages/blog/PlumberCostJohannesburg";
 
 function App() {
   return (
@@ -39,7 +46,13 @@ function App() {
           <Route path="/about" element={<AboutPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/reviews" element={<ReviewsPage />} />
-          {/* Blog section coming */}
+          {/* Blog Pages */}
+          <Route path="/blog" element={<BlogPage />} />
+          <Route path="/blog/unblock-drain-johannesburg" element={<UnblockDrainJohannesburg />} />
+          <Route path="/blog/burst-pipe-signs" element={<BurstPipeSigns />} />
+          <Route path="/blog/causes-of-blocked-drains-johannesburg" element={<CausesOfBlockedDrains />} />
+          <Route path="/blog/drain-jetting-vs-snaking" element={<DrainJettingVsSnaking />} />
+          <Route path="/blog/plumber-cost-johannesburg" element={<PlumberCostJohannesburg />} />
         </Routes>
       </BrowserRouter>
       <Toaster position="top-right" />
