@@ -58,10 +58,6 @@ const BlogPage = () => {
 
   return (
     <div className="min-h-screen bg-white">
-      <SEO 
-        title="Plumbing Tips & Advice"
-        description="Expert plumbing guides, DIY tips, and industry insights from Johannesburg's trusted plumbing specialists. Learn how to prevent blocked drains and when to call a professional."
-      />
       <Navigation />
       <StickyCTA />
 
