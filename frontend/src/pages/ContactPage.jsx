@@ -183,7 +183,7 @@ const ContactPage = () => {
                 <h2 className="text-3xl font-bold text-gray-900 mb-8">Send Us a Message</h2>
                 <Card>
                   <CardContent className="p-8">
-                    <form onSubmit={handleSubmit} className="space-y-6">
+                    <form onSubmit={handleSubmit} className="space-y-6" data-testid="contact-form">
                       <div>
                         <label className="block text-sm font-semibold mb-2 text-gray-900">Name *</label>
                         <Input
@@ -193,6 +193,7 @@ const ContactPage = () => {
                           onChange={handleChange}
                           placeholder="Your full name"
                           required
+                          data-testid="contact-name-input"
                         />
                       </div>
 
@@ -205,6 +206,7 @@ const ContactPage = () => {
                           onChange={handleChange}
                           placeholder="Your phone number"
                           required
+                          data-testid="contact-phone-input"
                         />
                       </div>
 
@@ -216,6 +218,7 @@ const ContactPage = () => {
                           value={formData.email}
                           onChange={handleChange}
                           placeholder="your.email@example.com"
+                          data-testid="contact-email-input"
                         />
                       </div>
 
@@ -226,6 +229,7 @@ const ContactPage = () => {
                           value={formData.service}
                           onChange={handleChange}
                           className="w-full border border-gray-300 rounded-md px-3 py-2"
+                          data-testid="contact-service-select"
                         >
                           <option value="">Select a service</option>
                           <option value="blocked-drains">Blocked Drains</option>
