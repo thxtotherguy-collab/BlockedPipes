@@ -100,19 +100,22 @@ const Home = () => {
     <div className="min-h-screen bg-white">
       {/* Header */}
       <header className="fixed top-0 left-0 right-0 z-50 bg-white shadow-md border-b border-gray-200">
-        <div className="container mx-auto px-4 py-3">
+        <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
-            <div className="flex items-center space-x-4">
-              <div className="bg-white rounded-lg p-2">
+            <div className="flex items-center space-x-5">
+              <div className="relative bg-gradient-to-br from-gray-50 to-white rounded-xl p-3 shadow-lg">
+                <div className="absolute inset-0 bg-red-600/5 rounded-xl"></div>
                 <img 
                   src="https://customer-assets.emergentagent.com/job_plumb-solution/artifacts/zd763sny_Blocked%20Pipes%20symbol%20Logo.png" 
                   alt="Blocked Pipes Logo" 
-                  className="h-16 w-16 object-contain"
+                  className="h-24 w-24 object-contain relative z-10 drop-shadow-md"
                 />
               </div>
               <div className="flex flex-col">
-                <h1 className="text-2xl font-black text-gray-900 leading-tight tracking-tight" style={{ fontFamily: 'Inter, system-ui, -apple-system, sans-serif' }}>Blocked Pipes</h1>
-                <p className="text-sm text-gray-600 leading-tight font-medium">High-Pressure Jetting. Low-Stress Living</p>
+                <h1 className="text-3xl font-black text-gray-900 leading-tight tracking-tight uppercase" style={{ fontFamily: 'Inter, system-ui, -apple-system, sans-serif', letterSpacing: '-0.02em' }}>
+                  Blocked Pipes
+                </h1>
+                <p className="text-sm text-red-600 leading-tight font-bold uppercase tracking-wide mt-1">High-Pressure Jetting. Low-Stress Living</p>
               </div>
             </div>
             <div className="flex items-center space-x-4">
@@ -551,17 +554,18 @@ const Home = () => {
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
             <div>
-              <div className="flex items-center space-x-3 mb-4">
-                <div className="bg-white rounded-lg p-2">
+              <div className="flex items-center space-x-4 mb-4">
+                <div className="relative bg-gradient-to-br from-gray-50 to-white rounded-xl p-3 shadow-lg">
+                  <div className="absolute inset-0 bg-red-600/5 rounded-xl"></div>
                   <img 
                     src="https://customer-assets.emergentagent.com/job_plumb-solution/artifacts/zd763sny_Blocked%20Pipes%20symbol%20Logo.png" 
                     alt="Blocked Pipes Logo" 
-                    className="h-12 w-12 object-contain"
+                    className="h-16 w-16 object-contain relative z-10 drop-shadow-md"
                   />
                 </div>
                 <div>
-                  <h3 className="text-xl font-black text-gray-900" style={{ fontFamily: 'Inter, system-ui, -apple-system, sans-serif' }}>Blocked Pipes</h3>
-                  <p className="text-xs text-gray-600 font-medium">High-Pressure Jetting. Low-Stress Living</p>
+                  <h3 className="text-2xl font-black text-gray-900 uppercase" style={{ fontFamily: 'Inter, system-ui, -apple-system, sans-serif', letterSpacing: '-0.02em' }}>Blocked Pipes</h3>
+                  <p className="text-xs text-red-600 font-bold uppercase tracking-wide">High-Pressure Jetting. Low-Stress Living</p>
                 </div>
               </div>
               <p className="text-gray-600">
