@@ -131,11 +131,11 @@ export const LocalBusinessSchema = () => {
 
 // SEO Meta Component
 const SEO = ({
-  title,
-  description,
-  canonical,
+  title = '',
+  description = '',
+  canonical = '',
   type = 'website',
-  image,
+  image = '',
   article = null
 }) => {
   const siteTitle = 'Blocked Pipes | Plumbing Johannesburg';
@@ -148,9 +148,9 @@ const SEO = ({
   return (
     <Helmet>
       {/* Primary Meta Tags */}
-      <title>{fullTitle}</title>
-      <meta name="title" content={fullTitle} />
-      <meta name="description" content={metaDescription} />
+      <title>{String(fullTitle)}</title>
+      <meta name="title" content={String(fullTitle)} />
+      <meta name="description" content={String(metaDescription)} />
       {canonical && <link rel="canonical" href={canonical} />}
 
       {/* Open Graph / Facebook */}
