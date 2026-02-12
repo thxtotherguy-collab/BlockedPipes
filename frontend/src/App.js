@@ -1,5 +1,4 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import { HelmetProvider } from "react-helmet-async";
 import "./App.css";
 import { Toaster } from "./components/ui/sonner";
 import HomePage from "./pages/HomePage";
