@@ -253,8 +253,17 @@ const ContactPage = () => {
                         type="submit"
                         size="lg"
                         className="w-full bg-red-600 hover:bg-red-700 text-white font-bold text-lg py-6"
+                        disabled={isSubmitting}
+                        data-testid="contact-submit-btn"
                       >
-                        Send Message
+                        {isSubmitting ? (
+                          <>
+                            <Loader2 className="w-5 h-5 mr-2 animate-spin" />
+                            Sending...
+                          </>
+                        ) : (
+                          'Send Message'
+                        )}
                       </Button>
 
                       <p className="text-sm text-gray-600 text-center">
