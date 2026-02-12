@@ -6,7 +6,6 @@ import { Card, CardContent } from '../components/ui/card';
 import Navigation from '../components/Navigation';
 import Footer from '../components/Footer';
 import StickyCTA from '../components/StickyCTA';
-import SEO from '../components/SEO';
 
 const BlogPage = () => {
   const blogPosts = [
