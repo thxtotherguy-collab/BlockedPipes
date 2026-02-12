@@ -250,6 +250,7 @@ const ContactPage = () => {
                           onChange={handleChange}
                           placeholder="Describe your plumbing issue..."
                           className="min-h-32"
+                          data-testid="contact-message-textarea"
                         />
                       </div>
 
