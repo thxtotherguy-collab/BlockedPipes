@@ -121,62 +121,66 @@ Build a multi-page SEO-optimized website for Blocked Pipes plumbing company to i
 ## Prioritized Backlog
 
 ### P0 Features (High Priority)
+1. **Technical SEO Enhancements**
+   - Local Business schema (JSON-LD structured data)
+   - Open Graph meta tags for social sharing
+   - Meta descriptions for all pages
 
-2. **FastAPI Endpoints**
-   - POST `/api/bookings` - Create new booking
-   - GET `/api/bookings` - List all bookings (admin)
-   - GET `/api/bookings/:id` - Get booking by ID
-   - PATCH `/api/bookings/:id` - Update booking status
+2. **Backend Contact Form**
+   - FastAPI endpoint: POST `/api/bookings`
+   - MongoDB storage for form submissions
+   - Email notifications to admin
 
-3. **Frontend-Backend Integration**
-   - Replace mock.js with actual API calls
-   - Error handling for API failures
-   - Loading states during submission
-   - Success/error notifications
-
-4. **Email Notifications (Optional Enhancement)**
-   - Send confirmation email to customer
-   - Notify admin of new booking
-
-### P1 Features (Should Have)
-
+### P1 Features (Medium Priority)
 1. **Admin Dashboard**
-   - View all bookings
-   - Update booking status (pending/confirmed/completed)
+   - View all booking submissions
+   - Mark bookings as pending/confirmed/completed
    - Filter by date, service type
-   - Contact customer
 
-2. **Enhanced Service Areas**
-   - Interactive map integration (Google Maps)
-   - Service area checker by address/zip code
+2. **Google Reviews Integration**
+   - Display real customer testimonials dynamically
+   - Google Places API integration
 
-3. **Pricing Information**
-   - Service pricing table
-   - Quote calculator
+3. **Interactive Service Areas Map**
+   - Google Maps integration
+   - Service area checker by suburb
 
-### P2 Features (Nice to Have)
-
-1. **Multi-language Support**
-2. **Live Chat Integration**
-3. **Blog/Resources Section**
-4. **Before/After Photo Gallery**
-5. **Customer Reviews Management System**
-6. **SMS Notifications**
-7. **Calendar Integration for Scheduling**
+### P2 Features (Nice to Have - Future)
+1. Real-time booking system with calendar
+2. Before/After photo gallery
+3. Live chat integration
+4. SMS notifications
+5. Multi-language support (Afrikaans)
 
 ---
 
-## Next Tasks
+## Technical Stack
+- **Frontend**: React 19, TailwindCSS, Shadcn UI
+- **UI Components**: embla-carousel-react, embla-carousel-autoplay
+- **Routing**: react-router-dom
+- **Icons**: Lucide React
+- **Backend**: FastAPI (Python) - not yet implemented
+- **Database**: MongoDB - not yet implemented
 
-### Immediate (Current Session)
-✅ Frontend with mock data completed
-✅ Custom logo integrated
-✅ Screenshots verified
-- Create backend API
-- Integrate frontend with backend
-- Test end-to-end booking flow
+## File Structure
+```
+/app/frontend/src/
+├── App.js              # Routes for all pages
+├── components/
+│   ├── Navigation.jsx
+│   ├── Footer.jsx
+│   └── StickyCTA.jsx
+├── pages/
+│   ├── HomePage.jsx
+│   ├── AboutPage.jsx
+│   ├── ContactPage.jsx
+│   ├── ReviewsPage.jsx
+│   ├── BlogPage.jsx
+│   ├── services/ (11 pages)
+│   └── blog/ (5 articles)
+```
 
-### API Contracts (To Be Implemented)
+---
 
 #### POST /api/bookings
 **Request:**
