@@ -95,8 +95,8 @@ const ContactPage = () => {
                       <Phone className="w-6 h-6 text-red-600 flex-shrink-0 mt-1" />
                       <div>
                         <h3 className="font-bold text-gray-900 mb-2">Phone</h3>
-                        <a href="tel:+27824120035" className="text-red-600 font-semibold hover:underline">
-                          +27 82 412 0035
+                        <a href="tel:+27683773507" className="text-red-600 font-semibold hover:underline">
+                          +27 68 377 3507
                         </a>
                         <p className="text-sm text-gray-600 mt-1">Available 24/7 for emergencies</p>
                       </div>
@@ -109,12 +109,12 @@ const ContactPage = () => {
                       <div>
                         <h3 className="font-bold text-gray-900 mb-2">WhatsApp</h3>
                         <a 
-                          href="https://wa.me/27824120035" 
+                          href="https://wa.me/27683773507" 
                           target="_blank" 
                           rel="noopener noreferrer"
                           className="text-red-600 font-semibold hover:underline"
                         >
-                          +27 82 412 0035
+                          +27 68 377 3507
                         </a>
                         <p className="text-sm text-gray-600 mt-1">Quick response via WhatsApp</p>
                       </div>
@@ -171,9 +171,9 @@ const ContactPage = () => {
                   <Button 
                     size="lg"
                     className="w-full bg-red-600 hover:bg-red-700 text-white font-bold"
-                    onClick={() => window.location.href = 'tel:+27824120035'}
+                    onClick={() => window.location.href = 'tel:+27683773507'}
                   >
-                    Call: +27 82 412 0035
+                    Call: +27 68 377 3507
                   </Button>
                 </div>
               </div>

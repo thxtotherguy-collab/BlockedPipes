@@ -19,7 +19,7 @@ const EmergencyPlumbingPage = () => {
   const faqs = [
     {
       question: 'Do you offer 24/7 emergency plumbing in Johannesburg?',
-      answer: 'Yes! We provide 24/7 emergency plumbing services across all Johannesburg areas. Call +27 82 412 0035 anytime, day or night, for urgent plumbing assistance.'
+      answer: 'Yes! We provide 24/7 emergency plumbing services across all Johannesburg areas. Call +27 68 377 3507 anytime, day or night, for urgent plumbing assistance.'
     },
     {
       question: 'How quickly can you respond to an emergency?',
@@ -60,12 +60,12 @@ const EmergencyPlumbingPage = () => {
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button size="lg" className="bg-red-600 hover:bg-red-700 text-white font-bold text-lg px-8 py-6 animate-pulse"
-                onClick={() => window.location.href = 'tel:+27824120035'}>
+                onClick={() => window.location.href = 'tel:+27683773507'}>
                 <Phone className="w-5 h-5 mr-2" />
                 Emergency Call Now
               </Button>
               <Button size="lg" variant="outline" className="bg-green-600 hover:bg-green-700 text-white border-0 font-bold text-lg px-8 py-6"
-                onClick={() => window.open('https://wa.me/27824120035', '_blank')}>
+                onClick={() => window.open('https://wa.me/27683773507', '_blank')}>
                 <MessageCircle className="w-5 h-5 mr-2" />
                 WhatsApp Emergency
               </Button>
@@ -211,12 +211,12 @@ const EmergencyPlumbingPage = () => {
           <p className="text-xl mb-8">24/7 Emergency Service - We're here to help anytime</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" className="bg-white text-red-600 hover:bg-gray-100 font-bold text-lg px-8 py-6 animate-pulse"
-              onClick={() => window.location.href = 'tel:+27824120035'}>
+              onClick={() => window.location.href = 'tel:+27683773507'}>
               <Phone className="w-5 h-5 mr-2" />
-              Emergency: +27 82 412 0035
+              Emergency: +27 68 377 3507
             </Button>
             <Button size="lg" variant="outline" className="bg-green-600 hover:bg-green-700 text-white border-0 font-bold text-lg px-8 py-6"
-              onClick={() => window.open('https://wa.me/27824120035', '_blank')}>
+              onClick={() => window.open('https://wa.me/27683773507', '_blank')}>
               <MessageCircle className="w-5 h-5 mr-2" />
               WhatsApp Emergency
             </Button>

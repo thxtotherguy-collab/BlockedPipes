@@ -60,7 +60,7 @@ const BurstPipeSigns = () => {
                   <h4 className="font-bold text-gray-900 m-0">Emergency?</h4>
                 </div>
                 <p className="text-gray-700 mb-0">
-                  If you have water flooding your property, turn off your main water supply immediately and call us at <a href="tel:+27824120035" className="text-red-600 font-bold">+27 82 412 0035</a>. We're available 24/7 for burst pipe emergencies in Johannesburg.
+                  If you have water flooding your property, turn off your main water supply immediately and call us at <a href="tel:+27683773507" className="text-red-600 font-bold">+27 68 377 3507</a>. We're available 24/7 for burst pipe emergencies in Johannesburg.
                 </p>
               </div>
 
@@ -183,14 +183,14 @@ const BurstPipeSigns = () => {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button size="lg" className="bg-white text-red-600 hover:bg-gray-100 font-bold"
-                  onClick={() => window.location.href = 'tel:+27824120035'}
+                  onClick={() => window.location.href = 'tel:+27683773507'}
                   data-testid="article-cta-call"
                 >
                   <Phone className="w-5 h-5 mr-2" />
-                  Call: +27 82 412 0035
+                  Call: +27 68 377 3507
                 </Button>
                 <Button size="lg" className="bg-green-600 hover:bg-green-700 text-white font-bold"
-                  onClick={() => window.open('https://wa.me/27824120035', '_blank')}
+                  onClick={() => window.open('https://wa.me/27683773507', '_blank')}
                   data-testid="article-cta-whatsapp"
                 >
                   <MessageCircle className="w-5 h-5 mr-2" />

@@ -31,7 +31,7 @@ const CommercialPlumbingPage = () => {
     },
     {
       question: 'Do you handle plumbing emergencies for businesses?',
-      answer: 'Yes, we provide 24/7 emergency commercial plumbing services. Call +27 82 412 0035 for immediate assistance with burst pipes, major leaks, or blocked drains.'
+      answer: 'Yes, we provide 24/7 emergency commercial plumbing services. Call +27 68 377 3507 for immediate assistance with burst pipes, major leaks, or blocked drains.'
     },
     {
       question: 'Are you licensed for commercial work?',
@@ -61,12 +61,12 @@ const CommercialPlumbingPage = () => {
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button size="lg" className="bg-red-600 hover:bg-red-700 text-white font-bold text-lg px-8 py-6"
-                onClick={() => window.location.href = 'tel:+27824120035'}>
+                onClick={() => window.location.href = 'tel:+27683773507'}>
                 <Phone className="w-5 h-5 mr-2" />
                 Call Now
               </Button>
               <Button size="lg" variant="outline" className="bg-green-600 hover:bg-green-700 text-white border-0 font-bold text-lg px-8 py-6"
-                onClick={() => window.open('https://wa.me/27824120035', '_blank')}>
+                onClick={() => window.open('https://wa.me/27683773507', '_blank')}>
                 <MessageCircle className="w-5 h-5 mr-2" />
                 WhatsApp Us
               </Button>
@@ -236,12 +236,12 @@ const CommercialPlumbingPage = () => {
           <p className="text-xl mb-8">Reliable business plumbing services - Get a free quote</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" className="bg-white text-red-600 hover:bg-gray-100 font-bold text-lg px-8 py-6"
-              onClick={() => window.location.href = 'tel:+27824120035'}>
+              onClick={() => window.location.href = 'tel:+27683773507'}>
               <Phone className="w-5 h-5 mr-2" />
-              Call: +27 82 412 0035
+              Call: +27 68 377 3507
             </Button>
             <Button size="lg" variant="outline" className="bg-green-600 hover:bg-green-700 text-white border-0 font-bold text-lg px-8 py-6"
-              onClick={() => window.open('https://wa.me/27824120035', '_blank')}>
+              onClick={() => window.open('https://wa.me/27683773507', '_blank')}>
               <MessageCircle className="w-5 h-5 mr-2" />
               WhatsApp Us
             </Button>

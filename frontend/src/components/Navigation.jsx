@@ -108,14 +108,14 @@ const Navigation = () => {
               Contact
             </Link>
             
-            <a href="tel:+27824120035" className="flex items-center space-x-2 text-gray-900 hover:text-red-600 transition-colors">
+            <a href="tel:+27683773507" className="flex items-center space-x-2 text-gray-900 hover:text-red-600 transition-colors">
               <Phone className="w-5 h-5" />
-              <span className="font-semibold">+27 82 412 0035</span>
+              <span className="font-semibold">+27 68 377 3507</span>
             </a>
             
             <Button 
               className="bg-red-600 hover:bg-red-700 text-white font-semibold"
-              onClick={() => window.location.href = 'tel:+27824120035'}
+              onClick={() => window.location.href = 'tel:+27683773507'}
             >
               Call Now
             </Button>
@@ -177,9 +177,9 @@ const Navigation = () => {
               
               <Button 
                 className="bg-red-600 hover:bg-red-700 text-white font-semibold w-full"
-                onClick={() => window.location.href = 'tel:+27824120035'}
+                onClick={() => window.location.href = 'tel:+27683773507'}
               >
-                Call Now: +27 82 412 0035
+                Call Now: +27 68 377 3507
               </Button>
             </nav>
           </div>

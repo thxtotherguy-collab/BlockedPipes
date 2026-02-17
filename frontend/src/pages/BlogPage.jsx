@@ -131,14 +131,14 @@ const BlogPage = () => {
           <p className="text-xl mb-8">Don't wait - call us now for fast, professional service</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" className="bg-white text-red-600 hover:bg-gray-100 font-bold text-lg px-8 py-6"
-              onClick={() => window.location.href = 'tel:+27824120035'}
+              onClick={() => window.location.href = 'tel:+27683773507'}
               data-testid="blog-cta-call"
             >
               <Phone className="w-5 h-5 mr-2" />
-              Call: +27 82 412 0035
+              Call: +27 68 377 3507
             </Button>
             <Button size="lg" variant="outline" className="bg-green-600 hover:bg-green-700 text-white border-0 font-bold text-lg px-8 py-6"
-              onClick={() => window.open('https://wa.me/27824120035', '_blank')}
+              onClick={() => window.open('https://wa.me/27683773507', '_blank')}
               data-testid="blog-cta-whatsapp"
             >
               <MessageCircle className="w-5 h-5 mr-2" />

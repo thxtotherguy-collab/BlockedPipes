@@ -163,15 +163,15 @@ const ReviewsPage = () => {
               <Button 
                 size="lg"
                 className="bg-red-600 hover:bg-red-700 text-white font-bold text-lg px-8 py-6"
-                onClick={() => window.location.href = 'tel:+27824120035'}
+                onClick={() => window.location.href = 'tel:+27683773507'}
               >
-                Call: +27 82 412 0035
+                Call: +27 68 377 3507
               </Button>
               <Button 
                 size="lg"
                 variant="outline"
                 className="border-2 border-red-600 text-red-600 hover:bg-red-600 hover:text-white font-bold text-lg px-8 py-6"
-                onClick={() => window.open('https://wa.me/27824120035', '_blank')}
+                onClick={() => window.open('https://wa.me/27683773507', '_blank')}
               >
                 WhatsApp Us
               </Button>
@@ -187,9 +187,9 @@ const ReviewsPage = () => {
           <Button 
             size="lg"
             className="bg-white text-red-600 hover:bg-gray-100 font-bold text-lg px-8 py-6"
-            onClick={() => window.location.href = 'tel:+27824120035'}
+            onClick={() => window.location.href = 'tel:+27683773507'}
           >
-            Get Started: +27 82 412 0035
+            Get Started: +27 68 377 3507
           </Button>
         </div>
       </section>
