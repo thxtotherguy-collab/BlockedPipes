@@ -12,7 +12,7 @@ Build a multi-page SEO-optimized website for Blocked Pipes plumbing company to i
 - Local Business schema implementation
 - Consistent NAP (Name, Address, Phone) formatting
 - Mobile-first design with sticky Call and WhatsApp CTAs
-- Contact: +27 82 412 0035, info@blockedpipes.co.za, 47 Outspan Rd, Morningside, Sandton, 2057
+- Contact: +27 68 377 3507, info@blockedpipes.co.za, 47 Outspan Rd, Morningside, Sandton, 2057
 
 ## User Personas
 1. **Emergency Customer**: Homeowner with urgent plumbing issue needing immediate service
